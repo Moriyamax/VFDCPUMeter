@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>VfdCpuMeter</AssemblyName>
+    <RootNamespace>VfdCpuMeter</RootNamespace>
+    <ApplicationIcon>Assets\vfd.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Version>1.0.0</Version>
+    <FileVersion>1.0.0.0</FileVersion>
+    <Product>VFD CPU Meter</Product>
+    <AssemblyTitle>VFD CPU Meter</AssemblyTitle>
+    <Description>VFD-style CPU and memory monitor for the Windows tray</Description>
+    <Copyright>Copyright (c) 2026 M.Moriyama</Copyright>
+    <SatelliteResourceLanguages>ja</SatelliteResourceLanguages>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <NoWarn>$(NoWarn);WFO0003</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\Fonts\DotGothic16-Regular.ttf" />
+    <Resource Include="Assets\vfd.ico" />
+    <Content Include="Assets\Fonts\OFL.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>
